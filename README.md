@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**CHRISDAIM/CHRISDAIM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[View my data science portfolio](https://chrisdaim.github.io/PORTFOLIOS/).
 
-Here are some ideas to get you started:
+## Quantitative research and financial analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My quant portfolio includes **20 independent Python projects**, each in its own public repository: 10 in quantitative research and 10 in financial analytics. Each project documents its data sources, methodology and results, and includes a dashboard.
+
+| Quantitative research | Financial analytics |
+| --- | --- |
+| [Treasury yield-curve forecasting](https://github.com/CHRISDAIM/Quant-Research-01-Treasury-Curve-Forecast) | [Value at Risk and expected shortfall](https://github.com/CHRISDAIM/Quant-Analyst-02-VaR-and-Expected-Shortfall) |
+| [Volatility forecasting](https://github.com/CHRISDAIM/Quant-Research-03-Volatility-Forecast) | [Performance attribution](https://github.com/CHRISDAIM/Quant-Analyst-01-Performance-Attribution) |
+
+[Browse all 20 quant projects](https://github.com/CHRISDAIM?tab=repositories&q=Quant-)
